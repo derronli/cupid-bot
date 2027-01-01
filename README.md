@@ -13,20 +13,24 @@ Note that for this demo, Cupid bot was trained to mimic a very affectionate boyf
 \
 **Invoking the \cupid_gen command in discord will prompt the bot to read in the previous message sent in the chat, and reply to it**
 
-![image](https://github.com/derronli/cupid-bot/assets/104483680/1a0279ec-28e4-4e1c-bfa4-10144d501d09)
+<img width="687" height="247" alt="img1" src="https://github.com/user-attachments/assets/e936323c-fe95-46a7-969a-9e8eb85b6ba1" />
+
 
 **Cupid Bot has basic emotional intelligence**  
 
-![image](https://github.com/derronli/cupid-bot/assets/104483680/70dd753c-d821-4842-94c3-2c1ab29b6eba)
+<img width="555" height="212" alt="img2" src="https://github.com/user-attachments/assets/78222b6e-7f04-4a3a-8fe4-0bf03b938c22" />
+
 
 **Cupid bot knows to use the User's commonly used emojis and words. It's almost creepy...**
 
-![image](https://github.com/derronli/cupid-bot/assets/104483680/73510af4-e871-4679-a573-c653a33d15cb)
+<img width="692" height="293" alt="img3" src="https://github.com/user-attachments/assets/8736b741-bea6-4e98-81c5-7898648e4973" />
+
 
 
 **Notice the short forms and texting style**
 
-![asdasd](https://github.com/derronli/cupid-bot/assets/104483680/c4c13ab5-1da2-49bc-b1f3-03e6e0edc31f)
+<img width="682" height="229" alt="img4" src="https://github.com/user-attachments/assets/1aa68182-2fd5-469a-9350-d97295715997" />
+
 
 **Cupid bot is funny**
 
@@ -42,17 +46,20 @@ To effectively show Cupid bot's ability to match speech patterns and adapt to th
 
 **Very different style**
 
-![image](https://github.com/derronli/cupid-bot/assets/104483680/ef031264-7c36-4bcc-bb78-fcbb2124a9c2)
+<img width="590" height="195" alt="img5" src="https://github.com/user-attachments/assets/c49b74a5-5739-4a48-8c14-aa20496d3002" />
+
 
 **Context: we normally ask each other to play League**
 
-![image](https://github.com/derronli/cupid-bot/assets/104483680/27e6bb8d-485f-4955-86fd-495b9042778e)
+<img width="685" height="269" alt="img6" src="https://github.com/user-attachments/assets/6e3b0ba4-cbb4-4780-90dd-7a6ede6c5be5" />
+
 
 ## Summarization Demo
 Prompt generated courtesy of ChatGPT\
 In case you're in the middle of a game/video/project and need to quickly reply to your significant other
 
-![image](https://github.com/derronli/cupid-bot/assets/104483680/11975ca4-c577-4739-996d-51129e3d8a87)
+<img width="706" height="547" alt="img7" src="https://github.com/user-attachments/assets/c90c20fe-3fa2-4ad7-9690-e24c22966a03" />
+
 
 ## How does it Work
 
